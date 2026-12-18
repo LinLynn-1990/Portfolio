@@ -6,8 +6,16 @@
   "icon": "🧩",
   "description": "Lin Lynn's portfolio (Amber Machine).",
   "category": "work",
-  "owner": { "name": "Lin Lynn", "contact": "github:LinLynn-1990" },
+  "owner": {
+    "name": "Lin Lynn",
+    "contact": "github:LinLynn-1990"
+  },
   "scopes": [],
   "embed": "auto",
-  "locales": { "vi": { "description": "Portfolio của Lin Lynn (Amber Machine)." } }
+  "locales": {
+    "vi": {
+      "description": "Portfolio của Lin Lynn (Amber Machine)."
+    }
+  },
+  "verify": "mc-verify-8818474c6006d3735e17df6f"
 }
